@@ -1,0 +1,113 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* PORTADA */
+.portada {
+    position: relative; /* Permite posicionar elementos encima (como el fondo oscuro) */
+    height: 400px; /* Altura de la portada */
+    background-image: url("ubate.webp"); /* Imagen de fondo */
+    background-size: cover; /* Hace que la imagen cubra todo el espacio */
+    background-position: center; /* Centra la imagen */
+
+    /* TEXTO */
+    display: flex; /* Activa flexbox para organizar el contenido */
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center; /* Centra verticalmente */
+}
+
+/* OSCURECER FONDO */
+.portada::before {
+    content: ""; /* Crea una capa extra (necesario para que funcione) */
+    position: absolute; /* La coloca encima de la imagen */
+    width: 100%; /* Ocupa todo el ancho */
+    height: 100%; /* Ocupa toda la altura */
+    background: rgba(0,0,0,0.4); /* Color negro transparente para oscurecer la imagen */
+}
+
+/* TEXTO PRINCIPAL */
+.portada-texto {
+    position: relative; /* Permite posicionarlo correctamente */
+    z-index: 2; /* Hace que el texto esté por encima del fondo oscuro */
+    color: white; /* Color del texto */
+    margin-top: 0px; /* Sin espacio arriba */
+}
+
+.portada-texto h1 {
+    font-size: 50px; /* Tamaño grande del título */
+    margin: 0; /* Elimina espacios externos del título */
+}
+
+/* MENÚ */
+
+.menu {
+    position: sticky; /* Hace que el menú se quede fijo cuando haces scroll */
+    top: 0; /* Indica que se pega en la parte superior de la página */
+    width: 100%; /* Hace que el menú ocupe todo el ancho */
+    background-color: #1c5d85; /* Color de fondo del menú */
+    text-align: center; /* Centra los enlaces horizontalmente */
+    z-index: 1000; /* Hace que el menú quede por encima de otros elementos */
+}
+
+.menu a {
+    display: inline-block; /* Permite que los enlaces estén en línea pero con tamaño tipo bloque */
+    padding: 15px 30px; /* Espacio interno (alto y ancho del botón) */
+    color: white; /* Color del texto */
+    text-decoration: none; /* Quita el subrayado de los enlaces */
+    font-weight: bold; /* Hace el texto en negrita */
+}
+
+.menu a:hover {
+    background-color: #144a6b; /* Cambia el color cuando pasas el mouse encima */
+}
+
+/* SECCIONES */
+section {
+    padding: 60px 10%; /* Espacio interno: 60px arriba/abajo y 10% a los lados */
+    background-color: #f5f7fa; /* Color de fondo general (gris claro) */
+}
+
+/* Secciones pares */
+section:nth-child(even) {
+    background-color: #e6f0fa; /* Color azul claro para secciones pares */
+}
+
+/* Secciones impares */
+section:nth-child(odd) {
+    background-color: #ffffff; /* Color blanco para secciones impares */
+}
+
+/* TÍTULOS */
+h2 {
+    color: #0b3c5d; /* Color del texto del título */
+    border-left: 5px solid #3282b8; /* Línea decorativa a la izquierda */
+    padding-left: 10px; /* Espacio entre la línea y el texto */
+}
+
+/* SUBTÍTULOS */
+h3 {
+    color: #3282b8; /* Color del subtítulo */
+}
+
+/* TEXTO */
+p {
+    max-width: 900px; /* Limita el ancho del texto para que no sea muy largo */
+    line-height: 1.7; /* Espacio entre líneas para mejor lectura */
+}
+
+/* IMÁGENES */
+img {
+    width: 100%; /* Hace que la imagen ocupe todo el ancho disponible */
+    max-width: 400px; /* Limita el tamaño máximo de la imagen */
+    display: block; /* Permite centrar la imagen */
+    margin: 20px auto; /* Espacio arriba/abajo y centrado horizontal */
+    border-radius: 10px; /* Bordes redondeados */
+}
+
+/* HIMNO */
+.himno {
+    text-align: center; /* Centra el texto */
+    max-width: 700px; /* Limita el ancho del contenido */
+    margin: auto; /* Centra el bloque horizontalmente */
+}
